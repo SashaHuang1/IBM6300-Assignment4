@@ -1,0 +1,108 @@
+---
+title: "ITP-Shopify Store - Assignment 4 - Collections and Navigation"
+author: "Yushan Huang"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-expand: 2
+    number-sections: true
+    code-link: true
+    code-tools: true
+    embed-resources: true
+    theme: cosmo
+    code-overflow: wrap
+editor: visual
+execute:
+  freeze: auto
+  echo: false
+---
+
+# Store Overview
+
+For this assignment, I organized my Shopify prototype store, **CPP Bronco Fresh Market**, around the way customers would naturally browse CPP Farm Store products online. The store focuses on fresh local products, specialty pantry items, giftable products, and seasonal shopping. My goal was to make the online store easy to understand from the homepage and simple to navigate from the main menu.
+
+> **Store concept:** CPP Bronco Fresh Market presents CPP Farm Store products in a clean ecommerce format that supports browsing, product discovery, and future online-to-offline shopping.
+
+# Collections / Categories Created
+
+I created multiple collections in Shopify so customers can browse products by product type instead of looking through one long product list. The main collections shown in my store include **Fresh Produce**, **Pickles**, **Honey & Preserves**, **Wine**, and **Dairy & Beverages**.
+
+| Collection | Purpose | Example products |
+|----|----|----|
+| Fresh Produce | Highlights fresh fruits and vegetables from the farm store | Strawberries and seasonal produce |
+| Pickles | Groups preserved and jarred specialty products | Pickled vegetables and pickled eggs |
+| Honey & Preserves | Organizes sweet pantry items and giftable local products | Syrup, honey, and preserves |
+| Wine | Creates a separate category for wine products | CPP Farm Store wine products |
+| Dairy & Beverages | Groups drinks and dairy-style products | Milk and beverage items |
+
+::: callout-note
+These collections make the store feel more like a real grocery or farm market website because customers can browse by shopping intention and product type.
+:::
+
+# Evidence Screenshots {.tabset}
+
+## Main Navigation Menu
+
+The storefront navigation includes major customer-facing sections: **Home**, **Products**, **Gift Baskets**, **Seasonal**, **About**, and **Contact**. This menu gives customers quick access to the most important parts of the store.
+
+![Main navigation menu on the storefront](1.png){#fig-nav width="100%"}
+
+## Collection Pages on the Storefront
+
+The storefront shows a **Shop by collection** section with visual collection cards. This helps customers quickly recognize product categories and choose where they want to shop.
+
+![Collection pages on the storefront](2.png){#fig-storefront width="100%"}
+
+## Collections in Shopify Admin
+
+The Shopify admin screenshot shows the collections that were created for the store, including Fresh Produce, Honey & Preserves, Wine, Pickles, and Dairy & Beverages.
+
+![Collections in Shopify admin](3.png){#fig-admin width="100%"}
+
+# Navigation Menu
+
+The main navigation menu was revised to make the store easier to browse. I included broad sections that match how customers would use the website:
+
+-   **Home** gives customers a starting point and brand introduction.
+-   **Products** lets customers shop the full product assortment.
+-   **Gift Baskets** supports customers who are shopping for gifts.
+-   **Seasonal** helps promote limited-time or holiday products.
+-   **About** explains the store identity and connection to CPP Farm Store.
+-   **Contact** helps customers find store information or ask questions.
+
+As shown in @fig-nav, the navigation is placed at the top of the storefront, so customers can access it from the homepage immediately.
+
+# Merchandising Logic Explanation
+
+I organized the store by product categories because CPP Farm Store has different types of products that customers may shop for different reasons. Fresh Produce is separated because customers looking for fruits and vegetables usually want quick access to seasonal fresh items. Pickles, Honey & Preserves, Wine, and Dairy & Beverages are also separated because they represent specialty products that customers may browse for pantry use, gifts, or local farm store discovery. This structure supports better merchandising because each category can have its own image, product group, and promotional focus. For example, Fresh Produce can be promoted during peak harvest periods, while Gift Baskets and Honey & Preserves can be promoted during holidays or special campus events.
+
+# Customer Experience Explanation
+
+The navigation structure helps customers shop more easily because it reduces confusion and gives them clear paths to browse the store. Instead of forcing customers to search through all products at once, the homepage and menu guide them toward common shopping goals such as browsing products, finding gift baskets, checking seasonal items, learning about the store, or contacting the business. The visual collection cards also make the shopping experience more user-friendly because customers can recognize categories through photos before clicking. This is especially useful for a farm store because many customers are motivated by freshness, local products, and seasonal availability.[^1]
+
+[^1]: In ecommerce, clear categories and navigation help customers find products faster and reduce friction during the shopping process.
+
+# CPP Farm Store Application Reflection
+
+CPP Farm Store could organize its online product categories around both product type and customer shopping needs. A strong online category structure could include Fresh Produce, Pantry & Preserves, Beverages, Gift Baskets, Seasonal Specials, and CPP-Made Products. This would help different customer groups shop more easily. CPP students might look for quick snacks or drinks, faculty and staff might browse fresh produce and pantry items, and alumni or campus visitors might be interested in gift baskets or CPP-branded products. CPP Farm Store could also use seasonal collections for holidays, harvest periods, and campus events so the online store always feels current and connected to the physical store.
+
+# Appendix
+
+## Required Links
+
+Replace the placeholders below with the final links after publishing the Quarto report.
+
+-   **Published GitHub Page:** <https://your-github-username.github.io/your-repo-name/>
+-   **GitHub Repository:** <https://github.com/your-github-username/your-repo-name>
+
+## File Checklist
+
+| Required file                             | Status                    |
+|-------------------------------------------|---------------------------|
+| QMD file                                  | Included                  |
+| HTML file                                 | Render from this QMD file |
+| Screenshot 1: main navigation             | Included as `1.png`       |
+| Screenshot 2: storefront collection pages | Included as `2.png`       |
+| Screenshot 3: Shopify admin collections   | Included as `3.png`       |
